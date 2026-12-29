@@ -119,7 +119,7 @@ for l in lessons:
     md+=f"\n## References\n\n{l['reference']}\n"+'\n'.join(f"- [{sources[s]['name']}]({sources[s]['url']})" for s in l['sources'])+'\n\nEducational draft; confirm current law before applying to a real situation.\n'
     (DOCS/'read'/f"{l['id']}.md").write_text(md)
 
-data={'title':'PrivacyLab: Data Protection & Governance Academy','version':'0.9.0','modules':modules,'lessons':lessons,'flashcards':allcards,'final':final,'sources':sources,'capstone':cap}
+data={'title':'PrivacyLab: Data Protection & Governance Academy','version':'0.10.0','modules':modules,'lessons':lessons,'flashcards':allcards,'final':final,'sources':sources,'capstone':cap}
 assert len(lessons)==48 and len(modules)==12 and len(allcards)==240 and len(final)==60
 assert sum(len(x['quiz']) for x in lessons)==144 and sum(len(x['review']) for x in modules)==120
 assert all(l['id'] in details for l in lessons)

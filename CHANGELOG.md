@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0 — 2026-12-29
+
+- Added full Latin American Spanish learning edition: all 48 lessons, 240 cards, 324 core items, case challenges, labs, article summaries, all notes, dossier and eleven CSVs.
+- Added accessible English/Español switch, shared progress and local language preference. Current route and supported interactive positions carry across explicit switches.
+- Preserved English lesson IDs and answer ordering, added bilingual parity and interaction validation.
+- Independent legal, translation and accessibility review remain 1.0 gates.
+
 ## 0.9.0 — 2026-12-29
 
 - Complete first-draft 12-module curriculum, 48 lessons, visual concept maps, and worked applications.
